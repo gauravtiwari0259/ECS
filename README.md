@@ -260,7 +260,3 @@ The scripts use synthetic perturbations of the supplied dataset. These experimen
 - The model is trained on the included dataset. Its reported test metrics do not by themselves establish performance across different panels, batteries, loads, or environmental conditions.
 - The noise tests use simulated perturbations. Real-world sensor noise, switching transients, communication failures, and hardware behaviour require separate testing.
 - This is a prototype and should not be used as the sole controller for a live power system. Add independent electrical protections, safe default states, relay interlocks, and appropriate supervision before any hardware deployment.
-
-## License
-
-No license is currently specified in this repository. Contact the repository owner before reusing or distributing the code.
